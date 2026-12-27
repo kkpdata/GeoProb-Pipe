@@ -139,7 +139,8 @@ expected_outputs_lm_wbi = test_data[output_keys_lm_wbi].to_dict(
 
 
 @pytest.mark.parametrize(
-    "input_data, expected", zip(inputs_lm_wbi_dict, expected_outputs_lm_wbi)
+    "input_data, expected",
+    list(zip(inputs_lm_wbi_dict, expected_outputs_lm_wbi)),
 )
 def test_limit_state_wbi(input_data, expected):
     """Test limit_state_wbi function"""
@@ -192,7 +193,8 @@ expected_outputs_lm_model4a = test_data[output_keys_lm_model4a].to_dict(
 
 
 @pytest.mark.parametrize(
-    "input_data, expected", zip(inputs_lm_model4a, expected_outputs_lm_model4a)
+    "input_data, expected",
+    list(zip(inputs_lm_model4a, expected_outputs_lm_model4a)),
 )
 def test_limit_state_model4a(input_data, expected):
     """Test limit_state_model4a function"""
@@ -254,7 +256,8 @@ expected_outputs_lm_moria = test_data[output_keys_lm_moria].to_dict(
 
 
 @pytest.mark.parametrize(
-    "input_data, expected", zip(inputs_lm_moria, expected_outputs_lm_moria)
+    "input_data, expected",
+    list(zip(inputs_lm_moria, expected_outputs_lm_moria)),
 )
 def test_limit_state_moria(input_data, expected):
     """Test limit_state_moria function"""

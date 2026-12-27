@@ -169,7 +169,8 @@ expected_outputs_calc_dh_c = data_calc_dh_c[output_key_calc_dh_c].to_dict(
 
 
 @pytest.mark.parametrize(
-    "inputs, expected", zip(inputs_calc_dh_c, expected_outputs_calc_dh_c)
+    "inputs, expected",
+    list(zip(inputs_calc_dh_c, expected_outputs_calc_dh_c)),
 )
 def test_calc_dh_c(inputs, expected):
     """Test calc_dh_c function with multiple test cases from Excel file"""
