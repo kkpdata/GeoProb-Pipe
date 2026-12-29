@@ -110,6 +110,16 @@ INITIAL_INPUT = [
         "source": "excel",
     },
     {
+        "name": "D_wvp",
+        "description": "Dikte van het watervoerende pakket.",
+        "remark": "",
+        "unit": "m",
+        "distribution_type": DistributionType.log_normal,
+        "mean": 50,
+        "deviation": 1.5,
+        "source": "excel",
+    },
+    {
         "name": "modelfactor_h",
         "description": "Modelfactor voor heave.",
         "remark": "",
@@ -141,7 +151,7 @@ INITIAL_INPUT = [
     },
     {
         "name": "modelfactor_aniso",
-        "description": "Modelfactor aniso.",
+        "description": "Modelfactor anisotropie.",
         "remark": "",
         "unit": "[-]",
         "distribution_type": DistributionType.log_normal,
@@ -151,7 +161,7 @@ INITIAL_INPUT = [
     },
     {
         "name": "modelfactor_ml",
-        "description": "Modelfactor ML.",
+        "description": "Modelfactor meerlaagsheid zandpakket.",
         "remark": "",
         "unit": "[-]",
         "distribution_type": DistributionType.log_normal,
@@ -170,18 +180,8 @@ INITIAL_INPUT = [
         "source": "excel",
     },
     {
-        "name": "D_wvp",
-        "description": "Dikte van het watervoerende pakket.",
-        "remark": "",
-        "unit": "m",
-        "distribution_type": DistributionType.log_normal,
-        "mean": 50,
-        "deviation": 1.5,
-        "source": "excel",
-    },
-    {
         "name": "modelfactor_u",
-        "description": "Modelfactor voor uplift.",
+        "description": "Modelfactor uplift.",
         "remark": "",
         "unit": "[-]",
         "distribution_type": DistributionType.log_normal,
@@ -210,7 +210,7 @@ INITIAL_INPUT = [
     },
     {
         "name": "modelfactor_p",
-        "description": "Modelfactor voor piping.",
+        "description": "Modelfactor piping.",
         "remark": "",
         "unit": "[-]",
         "distribution_type": DistributionType.log_normal,
