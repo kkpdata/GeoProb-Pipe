@@ -4,12 +4,13 @@ from probabilistic_library import DistributionType
 INITIAL_INPUT = [
     {
         "name": "L_kwelweg",
-        "description": "TODO",  # TODO
+        "description": "Horizontale kwelweg ten opzichte van het uittredepunt",  
         "remark": "",
         "unit": "m",
-        "distribution_type": DistributionType.deterministic,  # TODO
-        "mean": 150.0,  # TODO
-        "source": "spatial",  # TODO
+        "distribution_type": DistributionType.log_normal, 
+        "mean": 150.0,
+        "variation": 0.15,
+        "source": "spatial", 
     },
     {
         "name": "polderpeil",
@@ -51,23 +52,33 @@ INITIAL_INPUT = [
     },
     {
         "name": "r_exit",
-        "description": "TODO",  # TODO
+        "description": "Responsfactor in het uittredepunt",  
         "remark": "",
-        "unit": "-",  # TODO
-        "distribution_type": DistributionType.normal,  # TODO
-        "mean": -0.5,  # TODO
-        "deviation": 0.05,  # TODO
-        "source": "excel",  # TODO
+        "unit": "-",  
+        "distribution_type": DistributionType.normal,  
+        "mean": 0.7,  
+        "variation": 0.1,  
+        "source": "excel",  
     },
     {
         "name": "k_wvp",
-        "description": "",  # TODO
-        "remark": "",  # TODO
-        "unit": "",  # TODO
-        "distribution_type": DistributionType.log_normal,  # TODO
-        "mean": 2000.0,  # TODO
-        "variation": 0.35,  # TODO
-        "source": "excel",  # TODO
+        "description": "Doorlatendheid watervoerend pakket",  
+        "remark": "",  
+        "unit": "m/dag",  
+        "distribution_type": DistributionType.log_normal, 
+        "mean": 50.0,  
+        "variation": 0.35, 
+        "source": "excel", 
+    },
+    {
+        "name": "D_wvp",
+        "description": "Dikte van het watervoerende pakket.",
+        "remark": "",
+        "unit": "m",
+        "distribution_type": DistributionType.log_normal,
+        "mean": 50,
+        "deviation": 1.5,
+        "source": "excel",
     },
     {
         "name": "modelfactor_h",
@@ -81,43 +92,43 @@ INITIAL_INPUT = [
     },
     {
         "name": "modelfactor_ff",
-        "description": "Modelfactor voor fijne fractie.",
+        "description": "Modelfactor fijne fractie.",
         "remark": "",
         "unit": "[-]",
-        "distribution_type": DistributionType.log_normal,  # TODO
-        "mean": 1.0,  # TODO
-        "variation": 0.1,  # TODO
-        "source": "excel",  # TODO
+        "distribution_type": DistributionType.log_normal, 
+        "mean": 1.0,  
+        "variation": 0.1,  
+        "source": "excel",  
     },
     {
         "name": "modelfactor_3d",
-        "description": "Modelfactor voor 3D effecten.",
+        "description": "Modelfactor 3D effecten.",
         "remark": "",
         "unit": "[-]",
-        "distribution_type": DistributionType.log_normal,  # TODO
-        "mean": 1.0,  # TODO
-        "variation": 0.1,  # TODO
-        "source": "excel",  # TODO
+        "distribution_type": DistributionType.log_normal, 
+        "mean": 1.0, 
+        "variation": 0.1, 
+        "source": "excel", 
     },
     {
         "name": "modelfactor_aniso",
-        "description": "Modelfactor voor anisotropie.",
+        "description": "Modelfactor anisotropie.",
         "remark": "",
         "unit": "[-]",
-        "distribution_type": DistributionType.log_normal,  # TODO
-        "mean": 1.0,  # TODO
-        "variation": 0.1,  # TODO
-        "source": "excel",  # TODO
+        "distribution_type": DistributionType.log_normal,  
+        "mean": 1.0,  
+        "variation": 0.1,  
+        "source": "excel",  
     },
     {
         "name": "modelfactor_ml",
-        "description": "Modelfactor voor meerlaagsheid zandpakket.",
+        "description": "Modelfactor meerlaagsheid zandpakket.",
         "remark": "",
         "unit": "[-]",
-        "distribution_type": DistributionType.log_normal,  # TODO
-        "mean": 1.0,  # TODO
-        "variation": 0.1,  # TODO
-        "source": "excel",  # TODO
+        "distribution_type": DistributionType.log_normal,  
+        "mean": 1.0,  
+        "variation": 0.1,  
+        "source": "excel", 
     },
     {
         "name": "i_c_h",
@@ -130,18 +141,8 @@ INITIAL_INPUT = [
         "source": "excel",
     },
     {
-        "name": "D_wvp",
-        "description": "Dikte van het watervoerende pakket.",
-        "remark": "",
-        "unit": "m",
-        "distribution_type": DistributionType.log_normal,
-        "mean": 50,
-        "deviation": 1.5,
-        "source": "excel",
-    },
-    {
         "name": "modelfactor_u",
-        "description": "Modelfactor voor uplift.",
+        "description": "Modelfactor uplift.",
         "remark": "",
         "unit": "[-]",
         "distribution_type": DistributionType.log_normal,
@@ -164,13 +165,13 @@ INITIAL_INPUT = [
         "remark": "",
         "unit": "kN/m³",
         "distribution_type": DistributionType.log_normal,
-        "mean": 13.9,
+        "mean": 15.0,
         "variation": 0.05,
         "source": "excel",
     },
     {
         "name": "modelfactor_p",
-        "description": "Modelfactor voor piping.",
+        "description": "Modelfactor piping.",
         "remark": "",
         "unit": "[-]",
         "distribution_type": DistributionType.log_normal,
@@ -185,7 +186,7 @@ INITIAL_INPUT = [
         "unit": "m",
         "distribution_type": DistributionType.log_normal,
         "mean": 2.8e-4,
-        "variation": 0.15,
+        "variation": 0.12,
         "source": "excel",
     },
     {
