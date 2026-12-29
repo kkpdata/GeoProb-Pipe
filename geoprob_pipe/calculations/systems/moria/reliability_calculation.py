@@ -5,7 +5,7 @@ from typing import List, Dict, Union, Tuple
 
 
 class MORIACalculation(SystemCalculation):
-    """ Vooraf gedefinieerde System Reliability Calculation voor piping met het WBI-stijghoogtemodel. """
+    """ Vooraf gedefinieerde System Reliability Calculation voor piping met het MORIA-stijghoogtemodel. """
 
     def __init__(
             self,
